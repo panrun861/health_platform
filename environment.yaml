@@ -1,0 +1,5 @@
+name: health_platform
+channels:
+dependencies:
+  - pip:
+prefix: /opt/anaconda3/envs/health_platform

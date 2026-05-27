@@ -1,0 +1,61 @@
+# 应用基本信息
+spring:
+  application:
+    name: model-services
+
+  # Thymeleaf 模板引擎配置
+  thymeleaf:
+    prefix: classpath:/templates/
+    suffix: .html
+
+  # 文件上传限制
+  servlet:
+    multipart:
+      max-file-size: 1000MB
+      max-request-size: 1000MB
+
+  # 数据源配置（MySQL）
+  datasource:
+    url: jdbc:mysql://hp_mysql:3306/healthplatform?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+    # url: jdbc:mysql://192.168.154.128:3306/healthplatform?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+    driver-class-name: com.mysql.jdbc.Driver
+
+  # Redis 配置
+  data:
+    redis:
+      host: hp_redis
+      # host: 192.168.154.128
+      port: 6379
+      database: 0
+      password: root
+      # password: redisadmin
+
+  web:
+    resources:
+      static-locations: file:/app/storage/
+
+# Web 服务器配置
+server:
+  port: 8082
+
+localdocker:
+  base:
+    path: /app/storage/
+
+minio:
+  endpoint: http://121.43.63.191:29000             # MinIO服务器地址
+  access-key: minioadmin                           # 访问密钥（MINIO_ROOT_USER）
+  secret-key: minioadmin                           # 秘密密钥（MINIO_ROOT_PASSWORD）
+  bucket-name: health-platform-minio             # 默认使用的存储桶名称
+  # bucket-name: health-platform-minio-test          # 默认使用的存储桶名称
+
+# 日志配置（Logback 控制台输出）
+logging:
+  level:
+    com.pariys: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+  charset:
+    console: UTF-8

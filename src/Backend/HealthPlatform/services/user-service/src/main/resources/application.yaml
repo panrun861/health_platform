@@ -1,0 +1,18 @@
+server:
+  port: 8081
+
+spring:
+  data:
+    redis:
+      host: hp_redis
+      # host: 192.168.154.128
+      port: 6379
+      database: 0
+      password: root
+      # password: redisadmin
+  datasource:
+    url: jdbc:mysql://hp_mysql:3306/healthplatform?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+    # url: jdbc:mysql://192.168.154.128:3306/healthplatform?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+    driver-class-name: com.mysql.jdbc.Driver

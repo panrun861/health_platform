@@ -1,0 +1,188 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.3.8">
+  <diagram name="第 1 页" id="KFAI02qoaiTeZJ3gsjRb">
+    <mxGraphModel dx="1034" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-4" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ht4UOId4gTAoW2Exl9Sv-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="文件开始上传" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-32" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ht4UOId4gTAoW2Exl9Sv-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="文件上传" vertex="1">
+          <mxGeometry height="60" width="120" x="601" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-11" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ht4UOId4gTAoW2Exl9Sv-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;div&gt;上传文件&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-20" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GuwpRFYBakzcTVFEOQKu-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="返回上传成功信息" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-36" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="登录结束" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="598" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-10" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GuwpRFYBakzcTVFEOQKu-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="遍历所有上传文件" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-14" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="GuwpRFYBakzcTVFEOQKu-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-19" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-15" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="440" />
+              <mxPoint x="220" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-18" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.1333" y="-1" as="geometry">
+            <mxPoint y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="是否所有文件&lt;div&gt;上传完成&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-35" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-43" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="-0.4" y="-1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-60" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ht4UOId4gTAoW2Exl9Sv-58" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-61" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-60" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.1805" y="1" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-22" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="存储桶是否存在" vertex="1">
+          <mxGeometry height="80" width="120" x="601" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="返回服务端异常&lt;div&gt;ServiceException&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="771" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-36" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-44" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="-0.2" y="-1" as="geometry">
+            <mxPoint x="1" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-67" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-68" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-67" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.3422" y="-3" as="geometry">
+            <mxPoint x="-9" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-26" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="文件校验是否通过" vertex="1">
+          <mxGeometry height="80" width="120" x="601" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-37" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-55" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="上传文件" vertex="1">
+          <mxGeometry relative="1" x="-0.1143" y="1" as="geometry">
+            <mxPoint x="-1" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="解析上传信息" vertex="1">
+          <mxGeometry height="60" width="120" x="601" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-38" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-49" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="-0.0375" y="4" as="geometry">
+            <mxPoint x="-4" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-71" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-72" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-71" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.745" as="geometry">
+            <mxPoint x="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-29" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="文件上传是否成功" vertex="1">
+          <mxGeometry height="80" width="120" x="601" y="598" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-40" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ht4UOId4gTAoW2Exl9Sv-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-52" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="0.216" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-73" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-74" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-73" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.791" y="-1" as="geometry">
+            <mxPoint x="-1" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-30" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="文件表更新&lt;div&gt;是否成功&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="601" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="返回上传信息" vertex="1">
+          <mxGeometry height="60" width="120" x="601" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-62" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ht4UOId4gTAoW2Exl9Sv-59" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="创建存储桶" vertex="1">
+          <mxGeometry height="60" width="120" x="440" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-63" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-64" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.2881" as="geometry">
+            <mxPoint x="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-65" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-66" connectable="0" parent="Ht4UOId4gTAoW2Exl9Sv-65" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="-0.3945" y="-2" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-59" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="存储桶创建&lt;div&gt;是否成功&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="440" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-75" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="文件上传服务&lt;div&gt;完整流程&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="601" y="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

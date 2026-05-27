@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- 继承一级父模块 -->
+    <parent>
+        <groupId>com.pariys.HealthPlatform</groupId>
+        <artifactId>HealthPlatform-all</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>services</artifactId>
+    <packaging>pom</packaging> <!-- 二级聚合模块 -->
+    <name>HealthPlatform-services</name>
+    <description>业务服务聚合模块，包含所有微服务子模块</description>
+
+    <!-- 子模块声明 -->
+    <modules>
+        <module>user-service</module>
+        <module>file-service</module>
+    </modules>
+
+    <!-- 所有服务模块都会继承的公共依赖 -->
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-actuator</artifactId>
+        </dependency> <!-- Spring Boot Actuator - 应用监控和管理 -->
+        <dependency>
+            <groupId>io.micrometer</groupId>
+            <artifactId>micrometer-registry-prometheus</artifactId>
+        </dependency> <!-- Micrometer Prometheus 集成 - 监控指标暴露 -->
+    </dependencies>
+
+</project>

@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.4.0">
+  <diagram name="第 1 页" id="KFAI02qoaiTeZJ3gsjRb">
+    <mxGraphModel dx="1034" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tMzulZUi_k3-HMJSsQHu-2" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="tMzulZUi_k3-HMJSsQHu-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="获取文件下载路由" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="tMzulZUi_k3-HMJSsQHu-6" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GuwpRFYBakzcTVFEOQKu-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;div&gt;生成下载路由&lt;/div&gt;&lt;div&gt;并返回&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-36" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="获取下载路由结束" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="tMzulZUi_k3-HMJSsQHu-5" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GuwpRFYBakzcTVFEOQKu-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tMzulZUi_k3-HMJSsQHu-9" edge="1" parent="1" source="Ht4UOId4gTAoW2Exl9Sv-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ht4UOId4gTAoW2Exl9Sv-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tMzulZUi_k3-HMJSsQHu-10" connectable="0" parent="tMzulZUi_k3-HMJSsQHu-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.068" y="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="文件是否在&lt;div&gt;存储桶中&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Ht4UOId4gTAoW2Exl9Sv-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="返回服务端异常&lt;div&gt;ServiceException&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="500" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="tMzulZUi_k3-HMJSsQHu-3" edge="1" parent="1" source="tMzulZUi_k3-HMJSsQHu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ht4UOId4gTAoW2Exl9Sv-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tMzulZUi_k3-HMJSsQHu-4" connectable="0" parent="tMzulZUi_k3-HMJSsQHu-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="-0.28" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tMzulZUi_k3-HMJSsQHu-7" edge="1" parent="1" source="tMzulZUi_k3-HMJSsQHu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Ht4UOId4gTAoW2Exl9Sv-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tMzulZUi_k3-HMJSsQHu-8" connectable="0" parent="tMzulZUi_k3-HMJSsQHu-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.1752" y="-2" as="geometry">
+            <mxPoint x="-17" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tMzulZUi_k3-HMJSsQHu-1" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="文件存储桶&lt;div&gt;是否存在&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

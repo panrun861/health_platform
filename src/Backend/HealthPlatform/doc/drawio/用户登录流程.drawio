@@ -1,0 +1,59 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 Edg/144.0.0.0" version="29.3.8">
+  <diagram name="第 1 页" id="KFAI02qoaiTeZJ3gsjRb">
+    <mxGraphModel dx="1034" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-56" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GuwpRFYBakzcTVFEOQKu-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="用户开始登录" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="返回登录失败" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-33" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GuwpRFYBakzcTVFEOQKu-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="生成accessToken" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-35" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GuwpRFYBakzcTVFEOQKu-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="将accessToken&lt;div&gt;写入Redis&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-37" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GuwpRFYBakzcTVFEOQKu-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="返回登录成功信息" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="494" as="geometry" />
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-36" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="登录结束" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="582" as="geometry" />
+        </mxCell>
+        <mxCell id="4LPGw_KlUscg_Htp5VdP-1" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GuwpRFYBakzcTVFEOQKu-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4LPGw_KlUscg_Htp5VdP-2" connectable="0" parent="4LPGw_KlUscg_Htp5VdP-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="失败" vertex="1">
+          <mxGeometry relative="1" x="0.06" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4LPGw_KlUscg_Htp5VdP-3" edge="1" parent="1" source="GuwpRFYBakzcTVFEOQKu-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GuwpRFYBakzcTVFEOQKu-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4LPGw_KlUscg_Htp5VdP-4" connectable="0" parent="4LPGw_KlUscg_Htp5VdP-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="成功" vertex="1">
+          <mxGeometry relative="1" x="-0.744" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GuwpRFYBakzcTVFEOQKu-55" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="查询用户名" vertex="1">
+          <mxGeometry height="80" width="120" x="280" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
